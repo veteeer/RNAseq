@@ -4,7 +4,7 @@ A Snakemake workflow for paired-end bulk RNA-seq. It groups FASTQ files by sampl
 
 The default workflow also runs a **PAM50 breast cancer subtype classifier** on each sample. For other applications, use the [QC and quantification targets](#run-the-workflow) to skip prediction.
 
-[Installation](#installation) · [Input files](#input-files) · [Configuration](#configuration) · [Run](#run-the-workflow) · [Results](#results) · [PAM50](#interpreting-pam50-predictions) · [Troubleshooting](#troubleshooting)
+[Installation](#installation) · [Input files](#input-files) · [Configuration](#configuration) · [Run](#run-the-workflow)
 
 ## Workflow
 
